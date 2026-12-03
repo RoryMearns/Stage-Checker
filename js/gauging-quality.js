@@ -41,7 +41,6 @@ const totalGoodEl = document.getElementById('gq-total-good');
 const totalGrandEl = document.getElementById('gq-total-grand');
 const qualityCodeEl = document.getElementById('gq-quality-code');
 const notesInput = document.getElementById('gq-notes');
-const downloadButton = document.getElementById('gq-download');
 
 function recalculate() {
     let poorTotal = 0;
@@ -220,14 +219,6 @@ export function buildQualityReport() {
 
     return report;
 }
-
-downloadButton.addEventListener('click', () => {
-    const report = buildQualityReport();
-    const siteValue = sanitizeForFilename(sharedSiteValue());
-    const dateValue = sharedDateValue();
-    const nameParts = ['ADCP Gauging Quality Card', siteValue, dateValue].filter(Boolean);
-    downloadElementAsPng(report, `${nameParts.join(' - ')}.png`);
-});
 
 recalculate();
 
