@@ -1,6 +1,6 @@
-const FETCH_STAGE_LAMBDA_URL = 'https://yop7qymjl5.execute-api.ap-southeast-2.amazonaws.com/default/fetchStageData';
-const FETCH_FLOW_LAMBDA_URL = 'https://ct96qivjdd.execute-api.ap-southeast-2.amazonaws.com/default/fetchFlowData';
-const FETCH_DISCHARGE_TIME_SERIES_LAMBDA_URL = 'https://etopuz4a2f.execute-api.ap-southeast-2.amazonaws.com/default/fetchDischargeTimeSeries';
+const FETCH_STAGE_LAMBDA_URL = ''; //'https://yop7qymjl5.execute-api.ap-southeast-2.amazonaws.com/default/fetchStageData';
+const FETCH_FLOW_LAMBDA_URL = ''; //'https://ct96qivjdd.execute-api.ap-southeast-2.amazonaws.com/default/fetchFlowData';
+const FETCH_DISCHARGE_TIME_SERIES_LAMBDA_URL = ''; //'https://etopuz4a2f.execute-api.ap-southeast-2.amazonaws.com/default/fetchDischargeTimeSeries';
 
 async function postJson(url) {
     try {
